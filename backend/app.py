@@ -2,6 +2,7 @@ from flask import Flask, request, jsonify
 from flask_cors import CORS
 from models import db, Usuario, Materia, Nota, Periodo
 from werkzeug.security import check_password_hash, generate_password_hash
+import os
 import secrets
 
 app = Flask(__name__)
