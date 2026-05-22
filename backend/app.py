@@ -5,7 +5,6 @@ from werkzeug.security import check_password_hash, generate_password_hash
 import secrets
 
 app = Flask(__name__)
-import os
 app.config["SQLALCHEMY_DATABASE_URI"] = "sqlite:///" + os.path.join(os.path.dirname(os.path.abspath(__file__)), "escuela.db")
 app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
 
