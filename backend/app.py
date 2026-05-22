@@ -2,8 +2,8 @@ from flask import Flask, request, jsonify
 from flask_cors import CORS
 from models import db, Usuario, Materia, Nota, Periodo
 from werkzeug.security import check_password_hash, generate_password_hash
-import os
 import secrets
+import os
 
 app = Flask(__name__)
 app.config["SQLALCHEMY_DATABASE_URI"] = "sqlite:///" + os.path.join(os.path.dirname(os.path.abspath(__file__)), "escuela.db")
