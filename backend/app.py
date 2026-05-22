@@ -320,7 +320,9 @@ def inicializar_db():
         db.session.commit()
         print("✅  BD creada. Admin inicial: ADMIN-001 / admin123")
 
+# Inicializar siempre, tanto con gunicorn como con python app.py
+with app.app_context():
+    inicializar_db()
+
 if __name__ == "__main__":
-    with app.app_context():
-        inicializar_db()
     app.run(debug=True, port=5000)
